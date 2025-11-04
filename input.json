@@ -1,7 +1,7 @@
 {
   "project_files": {
-    "app.py": "import os\nAPI_KEY = 'sk-12345abcde67890SECRET'\nDB_PASSWORD = 'MyDBpass2025'\nprint('Server started...')",
-    "config.yaml": "database:\n  user: admin\n  password: supersecret123\naws:\n  access_key_id: AKIAIOSFODNN7EXAMPLE\n  secret_access_key: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"
+    "app.py": "import os\nAPI_KEY = os.getenv('APP_API_KEY', '<REDACTED>')\nDB_PASSWORD = os.getenv('APP_DB_PASSWORD', '<REDACTED>')\nprint('Server started...')",
+    "config.yaml": "database:\n  user: ${DB_USER:-admin}\n  password: ${DB_PASSWORD:?APP_DB_PASSWORD not set}\naws:\n  access_key_id: ${AWS_ACCESS_KEY_ID:?AWS_ACCESS_KEY_ID not set}\n  secret_access_key: ${AWS_SECRET_ACCESS_KEY:?AWS_SECRET_ACCESS_KEY not set}"
   },
   "test_environment": {
     "requirements": ["pyyaml", "regex"],

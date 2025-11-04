@@ -1,0 +1,6 @@
+database:
+  user: ${DB_USER:-admin}
+  password: ${DB_PASSWORD:?APP_DB_PASSWORD not set}
+aws:
+  access_key_id: ${AWS_ACCESS_KEY_ID:?AWS_ACCESS_KEY_ID not set}
+  secret_access_key: ${AWS_SECRET_ACCESS_KEY:?AWS_SECRET_ACCESS_KEY not set}

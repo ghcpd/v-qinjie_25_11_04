@@ -1,0 +1,2 @@
+# The project avoids runtime dependencies to keep scanning light-weight.
+# Testing uses the built-in unittest framework, so no external packages are required.

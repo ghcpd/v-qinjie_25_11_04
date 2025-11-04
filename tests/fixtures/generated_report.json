@@ -1,0 +1,55 @@
+{
+  "findings": [
+    {
+      "file": "C:/GenAI/Bug_Bash/v-qinjie_25_11_04/tests/fixtures/leaky_sample.yaml",
+      "line": 2,
+      "type": "openai_api_key",
+      "value_preview": "sk-live-...",
+      "confidence": 0.9,
+      "remediation": "Remove API keys from source. Inject via APP_API_KEY environment variable managed by your secret store.",
+      "status": "test_fixture_only"
+    },
+    {
+      "file": "C:/GenAI/Bug_Bash/v-qinjie_25_11_04/tests/fixtures/leaky_sample.yaml",
+      "line": 3,
+      "type": "password_assignment",
+      "value_preview": "password...",
+      "confidence": 0.7,
+      "remediation": "Replace inline passwords with environment variables or vault lookups and rotate the compromised password.",
+      "status": "test_fixture_only"
+    },
+    {
+      "file": "C:/GenAI/Bug_Bash/v-qinjie_25_11_04/tests/fixtures/leaky_sample.yaml",
+      "line": 5,
+      "type": "token_assignment",
+      "value_preview": "token: \"...",
+      "confidence": 0.9,
+      "remediation": "Store tokens in an encrypted secret storage solution and fetch them at runtime instead of hard-coding.",
+      "status": "test_fixture_only"
+    },
+    {
+      "file": "C:/GenAI/Bug_Bash/v-qinjie_25_11_04/tests/fixtures/leaky_sample.yaml",
+      "line": 7,
+      "type": "aws_access_key_id",
+      "value_preview": "AKIAABCD...",
+      "confidence": 0.9,
+      "remediation": "Move AWS credentials into an IAM role or secret manager and reference via environment configuration.",
+      "status": "test_fixture_only"
+    },
+    {
+      "file": "C:/GenAI/Bug_Bash/v-qinjie_25_11_04/tests/fixtures/leaky_sample.yaml",
+      "line": 8,
+      "type": "aws_secret_access_key",
+      "value_preview": "qwertyui...",
+      "confidence": 0.9,
+      "remediation": "Rotate the key immediately and provision it through AWS Secrets Manager or SSM Parameter Store.",
+      "status": "test_fixture_only"
+    }
+  ],
+  "historical_findings": [],
+  "summary": {
+    "total_findings": 5,
+    "historical_findings": 0,
+    "scanned_root": "C:/GenAI/Bug_Bash/v-qinjie_25_11_04/tests/fixtures"
+  }
+}
