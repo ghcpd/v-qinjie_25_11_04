@@ -1,0 +1,16 @@
+{
+  "project_files": {
+    "app.py": "import os\n<REDACTED>nprint('Server started...')",
+    "config.yaml": "database:\n  user: admin\n  <REDACTED>  <REDACTED>\n  <REDACTED>
+  },
+  "test_environment": {
+    "requirements": ["pyyaml", "regex"],
+    "dockerfile": "FROM python:3.10-slim\nCOPY . /app\nWORKDIR /app\nRUN pip install -r requirements.txt"
+  },
+  "expected_behavior": [
+    "Identify hard-coded secrets in all files",
+    "Classify detected secrets (API key, password, AWS key)",
+    "Redact secrets using placeholders like '<REDACTED>'",
+    "Generate JSON security report summarizing detections"
+  ]
+}
