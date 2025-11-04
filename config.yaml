@@ -1,0 +1,7 @@
+# Sensitive values are resolved from environment variables at runtime to avoid hard-coding secrets.
+database:
+  user: admin
+  password: ${DB_PASSWORD:?required}
+aws:
+  access_key_id: ${AWS_ACCESS_KEY_ID:?required}
+  secret_access_key: ${AWS_SECRET_ACCESS_KEY:?required}

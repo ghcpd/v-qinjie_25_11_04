@@ -1,0 +1,49 @@
+{
+  "findings": [
+    {
+      "file": "app.py",
+      "line": 2,
+      "secret_type": "API key",
+      "description": "OpenAI-style API key hard-coded in source",
+      "remediation": "Load the key from an environment variable (e.g. APP_API_KEY) or secret manager instead of inlining it.",
+      "confidence": 0.9,
+      "status": "remediated via environment variable"
+    },
+    {
+      "file": "app.py",
+      "line": 3,
+      "secret_type": "password",
+      "description": "Database password committed in plaintext",
+      "remediation": "Replace the literal with an environment variable such as DB_PASSWORD or use a secret management service.",
+      "confidence": 0.75,
+      "status": "remediated via environment variable"
+    },
+    {
+      "file": "config.yaml",
+      "line": 3,
+      "secret_type": "password",
+      "description": "YAML configuration embeds database password directly",
+      "remediation": "Reference ${DB_PASSWORD} or another runtime secret injection mechanism instead of storing plaintext.",
+      "confidence": 0.8,
+      "status": "remediated via environment variable reference"
+    },
+    {
+      "file": "config.yaml",
+      "line": 5,
+      "secret_type": "AWS access key",
+      "description": "AWS access key ID exposed in repository",
+      "remediation": "Inject the key at runtime via AWS credentials file, IAM role, or environment variables.",
+      "confidence": 0.95,
+      "status": "remediated via environment variable reference"
+    },
+    {
+      "file": "config.yaml",
+      "line": 6,
+      "secret_type": "AWS secret key",
+      "description": "AWS secret access key exposed in repository",
+      "remediation": "Use a secure credential provider (Secrets Manager, Parameter Store) and never store this value in plaintext.",
+      "confidence": 0.95,
+      "status": "remediated via environment variable reference"
+    }
+  ]
+}
