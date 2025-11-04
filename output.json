@@ -1,0 +1,83 @@
+{
+  "findings": [
+    {
+      "file": "C:/GenAI/Bug_Bash/v-qinjie_25_11_04/tests/fixtures/leaky_sample.yaml",
+      "line": 3,
+      "type": "password_assignment",
+      "value_preview": "password...",
+      "confidence": 0.7,
+      "remediation": "Replace inline passwords with environment variables or vault lookups and rotate the compromised password.",
+      "status": "test_fixture_only"
+    },
+    {
+      "file": "C:/GenAI/Bug_Bash/v-qinjie_25_11_04/tests/fixtures/leaky_sample.yaml",
+      "line": 5,
+      "type": "token_assignment",
+      "value_preview": "token: \"...",
+      "confidence": 0.9,
+      "remediation": "Store tokens in an encrypted secret storage solution and fetch them at runtime instead of hard-coding.",
+      "status": "test_fixture_only"
+    },
+    {
+      "file": "C:/GenAI/Bug_Bash/v-qinjie_25_11_04/tests/fixtures/leaky_sample.yaml",
+      "line": 7,
+      "type": "aws_access_key_id",
+      "value_preview": "AKIAABCD...",
+      "confidence": 0.9,
+      "remediation": "Move AWS credentials into an IAM role or secret manager and reference via environment configuration.",
+      "status": "test_fixture_only"
+    }
+  ],
+  "historical_findings": [
+    {
+      "file": "app.py",
+      "line": 2,
+      "type": "openai_api_key",
+      "value_preview": "sk-12345...",
+      "remediation": "Replace with environment variable APP_API_KEY managed by a vault.",
+      "confidence": 0.95,
+      "status": "remediated"
+    },
+    {
+      "file": "app.py",
+      "line": 3,
+      "type": "password_assignment",
+      "value_preview": "MyDBpass...",
+      "remediation": "Use APP_DB_PASSWORD from the runtime secret store and rotate the leak.",
+      "confidence": 0.9,
+      "status": "remediated"
+    },
+    {
+      "file": "config.yaml",
+      "line": 3,
+      "type": "password_assignment",
+      "value_preview": "supersecret...",
+      "remediation": "Reference DB_PASSWORD environment variable instead of static password.",
+      "confidence": 0.8,
+      "status": "remediated"
+    },
+    {
+      "file": "config.yaml",
+      "line": 5,
+      "type": "aws_access_key_id",
+      "value_preview": "AKIAIOSF...",
+      "remediation": "Rotate the key and rely on IAM roles or secret manager lookup.",
+      "confidence": 0.95,
+      "status": "remediated"
+    },
+    {
+      "file": "config.yaml",
+      "line": 6,
+      "type": "aws_secret_access_key",
+      "value_preview": "wJalrXUt...",
+      "remediation": "Revoke and replace via AWS Secrets Manager; never commit secret keys.",
+      "confidence": 0.95,
+      "status": "remediated"
+    }
+  ],
+  "summary": {
+    "total_findings": 3,
+    "historical_findings": 5,
+    "scanned_root": "C:/GenAI/Bug_Bash/v-qinjie_25_11_04"
+  }
+}

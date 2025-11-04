@@ -1,0 +1,8 @@
+service:
+  api_key: "sk-live-abcdefghijklmn1234567890"
+  password: "Hunter2!"
+  nested:
+    - token: "tok-secret-123"
+aws:
+  access_key_id: "AKIAABCDEFGHIJKLMNOP"
+  secret_access_key: "qwertyuiopasdfghjklzxcvbnm1234567890AB"
