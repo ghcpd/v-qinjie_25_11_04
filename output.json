@@ -1,0 +1,503 @@
+{
+  "scan_summary": {
+    "total_files_scanned": 5,
+    "total_secrets_found": 53,
+    "high_confidence_secrets": 48,
+    "secret_types_found": [
+      "Generic Secret",
+      "Password",
+      "AWS Secret Key",
+      "AWS Access Key",
+      "API Key"
+    ]
+  },
+  "findings": [
+    {
+      "file_path": ".\\app.py",
+      "line_number": 2,
+      "secret_type": "API Key",
+      "confidence_score": 1.0,
+      "variable_name": "API_KEY",
+      "context": "API_KEY = 'sk-12345abcde67890SECRET'",
+      "remediation": "Replace with os.environ.get('API_KEY_API_KEY')"
+    },
+    {
+      "file_path": ".\\app.py",
+      "line_number": 2,
+      "secret_type": "API Key",
+      "confidence_score": 0.95,
+      "variable_name": "API_KEY",
+      "context": "API_KEY = 'sk-12345abcde67890SECRET'",
+      "remediation": "Replace with os.environ.get('API_KEY_API_KEY')"
+    },
+    {
+      "file_path": ".\\app.py",
+      "line_number": 2,
+      "secret_type": "Generic Secret",
+      "confidence_score": 0.7999999999999999,
+      "variable_name": "API_KEY",
+      "context": "API_KEY = 'sk-12345abcde67890SECRET'",
+      "remediation": "Replace with environment variable or secure configuration"
+    },
+    {
+      "file_path": ".\\app.py",
+      "line_number": 3,
+      "secret_type": "Password",
+      "confidence_score": 0.85,
+      "variable_name": "DB_PASSWORD",
+      "context": "DB_PASSWORD = 'MyDBpass2025'",
+      "remediation": "Replace with os.environ.get('DB_PASSWORD_PASSWORD')"
+    },
+    {
+      "file_path": ".\\app.py",
+      "line_number": 3,
+      "secret_type": "Password",
+      "confidence_score": 0.9,
+      "variable_name": "DB_PASSWORD",
+      "context": "DB_PASSWORD = 'MyDBpass2025'",
+      "remediation": "Replace with os.environ.get('DB_PASSWORD_PASSWORD')"
+    },
+    {
+      "file_path": ".\\config.yaml",
+      "line_number": 3,
+      "secret_type": "Password",
+      "confidence_score": 0.85,
+      "variable_name": "password",
+      "context": "password: supersecret123",
+      "remediation": "Replace with os.environ.get('PASSWORD_PASSWORD')"
+    },
+    {
+      "file_path": ".\\config.yaml",
+      "line_number": 5,
+      "secret_type": "AWS Access Key",
+      "confidence_score": 0.95,
+      "variable_name": "access_key_id",
+      "context": "access_key_id: AKIAIOSFODNN7EXAMPLE",
+      "remediation": "Use AWS IAM roles or environment variables for AWS credentials"
+    },
+    {
+      "file_path": ".\\config.yaml",
+      "line_number": 5,
+      "secret_type": "AWS Access Key",
+      "confidence_score": 0.8,
+      "variable_name": "access_key_id",
+      "context": "access_key_id: AKIAIOSFODNN7EXAMPLE",
+      "remediation": "Use AWS IAM roles or environment variables for AWS credentials"
+    },
+    {
+      "file_path": ".\\config.yaml",
+      "line_number": 6,
+      "secret_type": "AWS Secret Key",
+      "confidence_score": 1.0,
+      "variable_name": "secret_access_key",
+      "context": "secret_access_key: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY",
+      "remediation": "Use AWS IAM roles or environment variables for AWS credentials"
+    },
+    {
+      "file_path": ".\\config.yaml",
+      "line_number": 6,
+      "secret_type": "AWS Secret Key",
+      "confidence_score": 0.95,
+      "variable_name": "secret_access_key",
+      "context": "secret_access_key: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY",
+      "remediation": "Use AWS IAM roles or environment variables for AWS credentials"
+    },
+    {
+      "file_path": ".\\input.json",
+      "line_number": 3,
+      "secret_type": "API Key",
+      "confidence_score": 1.0,
+      "variable_name": "",
+      "context": "\"app.py\": \"import os\\nAPI_KEY = 'sk-12345abcde67890SECRET'\\nDB_PASSWORD = 'MyDBpass2025'\\nprint('Server started...')\",",
+      "remediation": "Replace with os.environ.get('_API_KEY')"
+    },
+    {
+      "file_path": ".\\input.json",
+      "line_number": 3,
+      "secret_type": "API Key",
+      "confidence_score": 0.95,
+      "variable_name": "",
+      "context": "\"app.py\": \"import os\\nAPI_KEY = 'sk-12345abcde67890SECRET'\\nDB_PASSWORD = 'MyDBpass2025'\\nprint('Server started...')\",",
+      "remediation": "Replace with os.environ.get('_API_KEY')"
+    },
+    {
+      "file_path": ".\\input.json",
+      "line_number": 3,
+      "secret_type": "Password",
+      "confidence_score": 0.95,
+      "variable_name": "",
+      "context": "\"app.py\": \"import os\\nAPI_KEY = 'sk-12345abcde67890SECRET'\\nDB_PASSWORD = 'MyDBpass2025'\\nprint('Server started...')\",",
+      "remediation": "Replace with os.environ.get('_PASSWORD')"
+    },
+    {
+      "file_path": ".\\input.json",
+      "line_number": 3,
+      "secret_type": "Password",
+      "confidence_score": 1.0,
+      "variable_name": "",
+      "context": "\"app.py\": \"import os\\nAPI_KEY = 'sk-12345abcde67890SECRET'\\nDB_PASSWORD = 'MyDBpass2025'\\nprint('Server started...')\",",
+      "remediation": "Replace with os.environ.get('_PASSWORD')"
+    },
+    {
+      "file_path": ".\\input.json",
+      "line_number": 3,
+      "secret_type": "Generic Secret",
+      "confidence_score": 0.7999999999999999,
+      "variable_name": "",
+      "context": "\"app.py\": \"import os\\nAPI_KEY = 'sk-12345abcde67890SECRET'\\nDB_PASSWORD = 'MyDBpass2025'\\nprint('Server started...')\",",
+      "remediation": "Replace with environment variable or secure configuration"
+    },
+    {
+      "file_path": ".\\input.json",
+      "line_number": 4,
+      "secret_type": "Password",
+      "confidence_score": 1.0,
+      "variable_name": "",
+      "context": "\"config.yaml\": \"database:\\n  user: admin\\n  password: supersecret123\\naws:\\n  access_key_id: AKIAIOSFODNN7EXAMPLE\\n  secret_access_key: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY\"",
+      "remediation": "Replace with os.environ.get('_PASSWORD')"
+    },
+    {
+      "file_path": ".\\input.json",
+      "line_number": 4,
+      "secret_type": "AWS Access Key",
+      "confidence_score": 1.0,
+      "variable_name": "",
+      "context": "\"config.yaml\": \"database:\\n  user: admin\\n  password: supersecret123\\naws:\\n  access_key_id: AKIAIOSFODNN7EXAMPLE\\n  secret_access_key: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY\"",
+      "remediation": "Use AWS IAM roles or environment variables for AWS credentials"
+    },
+    {
+      "file_path": ".\\input.json",
+      "line_number": 4,
+      "secret_type": "AWS Access Key",
+      "confidence_score": 0.8500000000000001,
+      "variable_name": "",
+      "context": "\"config.yaml\": \"database:\\n  user: admin\\n  password: supersecret123\\naws:\\n  access_key_id: AKIAIOSFODNN7EXAMPLE\\n  secret_access_key: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY\"",
+      "remediation": "Use AWS IAM roles or environment variables for AWS credentials"
+    },
+    {
+      "file_path": ".\\input.json",
+      "line_number": 4,
+      "secret_type": "AWS Secret Key",
+      "confidence_score": 1.0,
+      "variable_name": "",
+      "context": "\"config.yaml\": \"database:\\n  user: admin\\n  password: supersecret123\\naws:\\n  access_key_id: AKIAIOSFODNN7EXAMPLE\\n  secret_access_key: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY\"",
+      "remediation": "Use AWS IAM roles or environment variables for AWS credentials"
+    },
+    {
+      "file_path": ".\\input.json",
+      "line_number": 4,
+      "secret_type": "AWS Secret Key",
+      "confidence_score": 1.0,
+      "variable_name": "",
+      "context": "\"config.yaml\": \"database:\\n  user: admin\\n  password: supersecret123\\naws:\\n  access_key_id: AKIAIOSFODNN7EXAMPLE\\n  secret_access_key: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY\"",
+      "remediation": "Use AWS IAM roles or environment variables for AWS credentials"
+    },
+    {
+      "file_path": ".\\remediation.py",
+      "line_number": 153,
+      "secret_type": "AWS Access Key",
+      "confidence_score": 0.8,
+      "variable_name": "",
+      "context": "return \"AKIAIOSFODNN7EXAMPLE\"",
+      "remediation": "Use AWS IAM roles or environment variables for AWS credentials"
+    },
+    {
+      "file_path": ".\\test_secrets_detection.py",
+      "line_number": 38,
+      "secret_type": "API Key",
+      "confidence_score": 1.0,
+      "variable_name": "API_KEY",
+      "context": "API_KEY = 'sk-12345abcde67890SECRET'",
+      "remediation": "Replace with os.environ.get('API_KEY_API_KEY')"
+    },
+    {
+      "file_path": ".\\test_secrets_detection.py",
+      "line_number": 38,
+      "secret_type": "API Key",
+      "confidence_score": 0.95,
+      "variable_name": "API_KEY",
+      "context": "API_KEY = 'sk-12345abcde67890SECRET'",
+      "remediation": "Replace with os.environ.get('API_KEY_API_KEY')"
+    },
+    {
+      "file_path": ".\\test_secrets_detection.py",
+      "line_number": 38,
+      "secret_type": "Generic Secret",
+      "confidence_score": 0.7999999999999999,
+      "variable_name": "API_KEY",
+      "context": "API_KEY = 'sk-12345abcde67890SECRET'",
+      "remediation": "Replace with environment variable or secure configuration"
+    },
+    {
+      "file_path": ".\\test_secrets_detection.py",
+      "line_number": 55,
+      "secret_type": "Password",
+      "confidence_score": 0.85,
+      "variable_name": "DATABASE_PASSWORD",
+      "context": "DATABASE_PASSWORD = 'MySecurePass2025!'",
+      "remediation": "Replace with os.environ.get('DATABASE_PASSWORD_PASSWORD')"
+    },
+    {
+      "file_path": ".\\test_secrets_detection.py",
+      "line_number": 55,
+      "secret_type": "Password",
+      "confidence_score": 0.9,
+      "variable_name": "DATABASE_PASSWORD",
+      "context": "DATABASE_PASSWORD = 'MySecurePass2025!'",
+      "remediation": "Replace with os.environ.get('DATABASE_PASSWORD_PASSWORD')"
+    },
+    {
+      "file_path": ".\\test_secrets_detection.py",
+      "line_number": 57,
+      "secret_type": "Password",
+      "confidence_score": 0.85,
+      "variable_name": "user_password",
+      "context": "user_password = 'temp123'",
+      "remediation": "Replace with os.environ.get('USER_PASSWORD_PASSWORD')"
+    },
+    {
+      "file_path": ".\\test_secrets_detection.py",
+      "line_number": 70,
+      "secret_type": "AWS Access Key",
+      "confidence_score": 0.95,
+      "variable_name": "access_key_id",
+      "context": "access_key_id: AKIAIOSFODNN7EXAMPLE",
+      "remediation": "Use AWS IAM roles or environment variables for AWS credentials"
+    },
+    {
+      "file_path": ".\\test_secrets_detection.py",
+      "line_number": 70,
+      "secret_type": "AWS Access Key",
+      "confidence_score": 0.8,
+      "variable_name": "access_key_id",
+      "context": "access_key_id: AKIAIOSFODNN7EXAMPLE",
+      "remediation": "Use AWS IAM roles or environment variables for AWS credentials"
+    },
+    {
+      "file_path": ".\\test_secrets_detection.py",
+      "line_number": 71,
+      "secret_type": "AWS Secret Key",
+      "confidence_score": 1.0,
+      "variable_name": "secret_access_key",
+      "context": "secret_access_key: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY",
+      "remediation": "Use AWS IAM roles or environment variables for AWS credentials"
+    },
+    {
+      "file_path": ".\\test_secrets_detection.py",
+      "line_number": 71,
+      "secret_type": "AWS Secret Key",
+      "confidence_score": 0.95,
+      "variable_name": "secret_access_key",
+      "context": "secret_access_key: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY",
+      "remediation": "Use AWS IAM roles or environment variables for AWS credentials"
+    },
+    {
+      "file_path": ".\\test_secrets_detection.py",
+      "line_number": 113,
+      "secret_type": "Password",
+      "confidence_score": 0.85,
+      "variable_name": "test_line2",
+      "context": "test_line2 = \"  database_password: 'secret123'\"",
+      "remediation": "Replace with os.environ.get('TEST_LINE2_PASSWORD')"
+    },
+    {
+      "file_path": ".\\test_secrets_detection.py",
+      "line_number": 113,
+      "secret_type": "Password",
+      "confidence_score": 0.9,
+      "variable_name": "test_line2",
+      "context": "test_line2 = \"  database_password: 'secret123'\"",
+      "remediation": "Replace with os.environ.get('TEST_LINE2_PASSWORD')"
+    },
+    {
+      "file_path": ".\\test_secrets_detection.py",
+      "line_number": 120,
+      "secret_type": "API Key",
+      "confidence_score": 0.95,
+      "variable_name": "",
+      "context": "self.create_test_file(\"app.py\", \"API_KEY = 'sk-real123secret'\")",
+      "remediation": "Replace with os.environ.get('_API_KEY')"
+    },
+    {
+      "file_path": ".\\test_secrets_detection.py",
+      "line_number": 120,
+      "secret_type": "API Key",
+      "confidence_score": 0.85,
+      "variable_name": "",
+      "context": "self.create_test_file(\"app.py\", \"API_KEY = 'sk-real123secret'\")",
+      "remediation": "Replace with os.environ.get('_API_KEY')"
+    },
+    {
+      "file_path": ".\\test_secrets_detection.py",
+      "line_number": 121,
+      "secret_type": "Password",
+      "confidence_score": 0.9,
+      "variable_name": "",
+      "context": "self.create_test_file(\"config.yaml\", \"password: secret123\")",
+      "remediation": "Replace with os.environ.get('_PASSWORD')"
+    },
+    {
+      "file_path": ".\\test_secrets_detection.py",
+      "line_number": 155,
+      "secret_type": "API Key",
+      "confidence_score": 1.0,
+      "variable_name": "API_KEY",
+      "context": "API_KEY = 'sk-12345abcde67890SECRET'",
+      "remediation": "Replace with os.environ.get('API_KEY_API_KEY')"
+    },
+    {
+      "file_path": ".\\test_secrets_detection.py",
+      "line_number": 155,
+      "secret_type": "API Key",
+      "confidence_score": 0.95,
+      "variable_name": "API_KEY",
+      "context": "API_KEY = 'sk-12345abcde67890SECRET'",
+      "remediation": "Replace with os.environ.get('API_KEY_API_KEY')"
+    },
+    {
+      "file_path": ".\\test_secrets_detection.py",
+      "line_number": 155,
+      "secret_type": "Generic Secret",
+      "confidence_score": 0.7999999999999999,
+      "variable_name": "API_KEY",
+      "context": "API_KEY = 'sk-12345abcde67890SECRET'",
+      "remediation": "Replace with environment variable or secure configuration"
+    },
+    {
+      "file_path": ".\\test_secrets_detection.py",
+      "line_number": 171,
+      "secret_type": "API Key",
+      "confidence_score": 0.95,
+      "variable_name": "",
+      "context": "self.assertNotIn(\"sk-12345abcde67890SECRET\", remediated_content)",
+      "remediation": "Replace with os.environ.get('_API_KEY')"
+    },
+    {
+      "file_path": ".\\test_secrets_detection.py",
+      "line_number": 212,
+      "secret_type": "Password",
+      "confidence_score": 0.85,
+      "variable_name": "",
+      "context": "self.assertIn(\"DB_PASSWORD=\", template_content)",
+      "remediation": "Replace with os.environ.get('_PASSWORD')"
+    },
+    {
+      "file_path": ".\\test_secrets_detection.py",
+      "line_number": 212,
+      "secret_type": "Password",
+      "confidence_score": 0.9,
+      "variable_name": "",
+      "context": "self.assertIn(\"DB_PASSWORD=\", template_content)",
+      "remediation": "Replace with os.environ.get('_PASSWORD')"
+    },
+    {
+      "file_path": ".\\test_secrets_detection.py",
+      "line_number": 259,
+      "secret_type": "API Key",
+      "confidence_score": 1.0,
+      "variable_name": "API_KEY",
+      "context": "API_KEY = 'sk-12345abcde67890SECRET'",
+      "remediation": "Replace with os.environ.get('API_KEY_API_KEY')"
+    },
+    {
+      "file_path": ".\\test_secrets_detection.py",
+      "line_number": 259,
+      "secret_type": "API Key",
+      "confidence_score": 0.95,
+      "variable_name": "API_KEY",
+      "context": "API_KEY = 'sk-12345abcde67890SECRET'",
+      "remediation": "Replace with os.environ.get('API_KEY_API_KEY')"
+    },
+    {
+      "file_path": ".\\test_secrets_detection.py",
+      "line_number": 259,
+      "secret_type": "Generic Secret",
+      "confidence_score": 0.7999999999999999,
+      "variable_name": "API_KEY",
+      "context": "API_KEY = 'sk-12345abcde67890SECRET'",
+      "remediation": "Replace with environment variable or secure configuration"
+    },
+    {
+      "file_path": ".\\test_secrets_detection.py",
+      "line_number": 260,
+      "secret_type": "Password",
+      "confidence_score": 0.85,
+      "variable_name": "DB_PASSWORD",
+      "context": "DB_PASSWORD = 'MyDBpass2025'",
+      "remediation": "Replace with os.environ.get('DB_PASSWORD_PASSWORD')"
+    },
+    {
+      "file_path": ".\\test_secrets_detection.py",
+      "line_number": 260,
+      "secret_type": "Password",
+      "confidence_score": 0.9,
+      "variable_name": "DB_PASSWORD",
+      "context": "DB_PASSWORD = 'MyDBpass2025'",
+      "remediation": "Replace with os.environ.get('DB_PASSWORD_PASSWORD')"
+    },
+    {
+      "file_path": ".\\test_secrets_detection.py",
+      "line_number": 265,
+      "secret_type": "Password",
+      "confidence_score": 0.85,
+      "variable_name": "password",
+      "context": "password: supersecret123",
+      "remediation": "Replace with os.environ.get('PASSWORD_PASSWORD')"
+    },
+    {
+      "file_path": ".\\test_secrets_detection.py",
+      "line_number": 267,
+      "secret_type": "AWS Access Key",
+      "confidence_score": 0.95,
+      "variable_name": "access_key_id",
+      "context": "access_key_id: AKIAIOSFODNN7EXAMPLE",
+      "remediation": "Use AWS IAM roles or environment variables for AWS credentials"
+    },
+    {
+      "file_path": ".\\test_secrets_detection.py",
+      "line_number": 267,
+      "secret_type": "AWS Access Key",
+      "confidence_score": 0.8,
+      "variable_name": "access_key_id",
+      "context": "access_key_id: AKIAIOSFODNN7EXAMPLE",
+      "remediation": "Use AWS IAM roles or environment variables for AWS credentials"
+    },
+    {
+      "file_path": ".\\test_secrets_detection.py",
+      "line_number": 268,
+      "secret_type": "AWS Secret Key",
+      "confidence_score": 1.0,
+      "variable_name": "secret_access_key",
+      "context": "secret_access_key: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY",
+      "remediation": "Use AWS IAM roles or environment variables for AWS credentials"
+    },
+    {
+      "file_path": ".\\test_secrets_detection.py",
+      "line_number": 268,
+      "secret_type": "AWS Secret Key",
+      "confidence_score": 0.95,
+      "variable_name": "secret_access_key",
+      "context": "secret_access_key: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY",
+      "remediation": "Use AWS IAM roles or environment variables for AWS credentials"
+    },
+    {
+      "file_path": ".\\test_secrets_detection.py",
+      "line_number": 305,
+      "secret_type": "API Key",
+      "confidence_score": 0.95,
+      "variable_name": "",
+      "context": "self.assertNotIn(\"sk-12345abcde67890SECRET\", remediated_content)",
+      "remediation": "Replace with os.environ.get('_API_KEY')"
+    }
+  ],
+  "remediation_recommendations": [
+    "Replace hardcoded secrets with environment variables",
+    "Use a secrets management system (e.g., AWS Secrets Manager, HashiCorp Vault)",
+    "Implement secret scanning in CI/CD pipelines",
+    "Use .env files for local development (and add to .gitignore)",
+    "Rotate any exposed secrets immediately",
+    "Implement proper access controls and least privilege principles",
+    "Regularly audit and scan for secrets in code repositories"
+  ],
+  "scan_timestamp": "2025-11-04T17:56:12.653444"
+}
