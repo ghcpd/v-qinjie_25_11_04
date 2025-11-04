@@ -1,0 +1,6 @@
+database:
+  user: admin
+  password: supersecret123
+aws:
+  access_key_id: AKIAIOSFODNN7EXAMPLE
+  secret_access_key: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
