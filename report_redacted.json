@@ -1,0 +1,289 @@
+{
+  "generated_at": "2025-11-04T08:50:47.939673+00:00",
+  "root": "C:\\GenAI\\Bug_Bash\\v-qinjie_25_11_04",
+  "summary": {
+    "total_files_scanned": 5,
+    "total_findings": 31
+  },
+  "findings": [
+    {
+      "file": "app.py",
+      "line": 4,
+      "secret_type": "Generic API Key",
+      "secret_snippet": "sk-12345abcde67890SECRET",
+      "confidence": 0.95,
+      "remediation": "Use environment variable (e.g., os.getenv('API_KEY')). Use environment variable API_KEY.",
+      "variable": "API_KEY"
+    },
+    {
+      "file": "app.py",
+      "line": 5,
+      "secret_type": "Password Assignment",
+      "secret_snippet": "PASSWORD = 'MyDBpass2025'",
+      "confidence": 0.9,
+      "remediation": "Replace with environment variable (e.g., os.getenv('DB_PASSWORD')).",
+      "variable": null
+    },
+    {
+      "file": "config.yaml",
+      "line": 3,
+      "secret_type": "Password Assignment",
+      "secret_snippet": "password: supersecret123",
+      "confidence": 0.9,
+      "remediation": "Replace with environment variable (e.g., os.getenv('DB_PASSWORD')).",
+      "variable": null
+    },
+    {
+      "file": "config.yaml",
+      "line": 5,
+      "secret_type": "AWS Access Key ID",
+      "secret_snippet": "AKIAIOSFODNN7EXAMPLE",
+      "confidence": 0.98,
+      "remediation": "Store in AWS credentials file or secret manager (e.g., AWS Secrets Manager). Use environment variable ACCESS_KEY_ID.",
+      "variable": "access_key_id"
+    },
+    {
+      "file": "input.json",
+      "line": 3,
+      "secret_type": "Generic API Key",
+      "secret_snippet": "sk-12345abcde67890SECRET",
+      "confidence": 0.95,
+      "remediation": "Use environment variable (e.g., os.getenv('API_KEY')). Use environment variable NAPI_KEY.",
+      "variable": "nAPI_KEY"
+    },
+    {
+      "file": "input.json",
+      "line": 3,
+      "secret_type": "Password Assignment",
+      "secret_snippet": "PASSWORD = 'MyDBpass2025'",
+      "confidence": 0.9,
+      "remediation": "Replace with environment variable (e.g., os.getenv('DB_PASSWORD')).",
+      "variable": null
+    },
+    {
+      "file": "input.json",
+      "line": 4,
+      "secret_type": "AWS Access Key ID",
+      "secret_snippet": "AKIAIOSFODNN7EXAMPLE",
+      "confidence": 0.98,
+      "remediation": "Store in AWS credentials file or secret manager (e.g., AWS Secrets Manager). Use environment variable ACCESS_KEY_ID.",
+      "variable": "access_key_id"
+    },
+    {
+      "file": "input.json",
+      "line": 4,
+      "secret_type": "Password Assignment",
+      "secret_snippet": "password: supersecret123\\naws:\\n",
+      "confidence": 0.9,
+      "remediation": "Replace with environment variable (e.g., os.getenv('DB_PASSWORD')).",
+      "variable": null
+    },
+    {
+      "file": "report.json",
+      "line": 13,
+      "secret_type": "Generic API Key",
+      "secret_snippet": "sk-12345abcde67890SECRET",
+      "confidence": 0.95,
+      "remediation": "Use environment variable (e.g., os.getenv('API_KEY')).",
+      "variable": null
+    },
+    {
+      "file": "report.json",
+      "line": 22,
+      "secret_type": "Password Assignment",
+      "secret_snippet": "PASSWORD = 'MyDBpass2025'",
+      "confidence": 0.9,
+      "remediation": "Replace with environment variable (e.g., os.getenv('DB_PASSWORD')).",
+      "variable": null
+    },
+    {
+      "file": "report.json",
+      "line": 31,
+      "secret_type": "AWS Access Key ID",
+      "secret_snippet": "AKIAIOSFODNN7EXAMPLE",
+      "confidence": 0.98,
+      "remediation": "Store in AWS credentials file or secret manager (e.g., AWS Secrets Manager).",
+      "variable": null
+    },
+    {
+      "file": "report.json",
+      "line": 40,
+      "secret_type": "Generic API Key",
+      "secret_snippet": "sk-12345abcde67890SECRET",
+      "confidence": 0.95,
+      "remediation": "Use environment variable (e.g., os.getenv('API_KEY')).",
+      "variable": null
+    },
+    {
+      "file": "report.json",
+      "line": 49,
+      "secret_type": "Password Assignment",
+      "secret_snippet": "PASSWORD = 'MyDBpass2025'",
+      "confidence": 0.9,
+      "remediation": "Replace with environment variable (e.g., os.getenv('DB_PASSWORD')).",
+      "variable": null
+    },
+    {
+      "file": "report.json",
+      "line": 58,
+      "secret_type": "AWS Access Key ID",
+      "secret_snippet": "AKIAIOSFODNN7EXAMPLE",
+      "confidence": 0.98,
+      "remediation": "Store in AWS credentials file or secret manager (e.g., AWS Secrets Manager).",
+      "variable": null
+    },
+    {
+      "file": "report.json",
+      "line": 67,
+      "secret_type": "Generic API Key",
+      "secret_snippet": "sk-12345abcde67890SECRET",
+      "confidence": 0.95,
+      "remediation": "Use environment variable (e.g., os.getenv('API_KEY')).",
+      "variable": null
+    },
+    {
+      "file": "report.json",
+      "line": 76,
+      "secret_type": "Password Assignment",
+      "secret_snippet": "PASSWORD = 'MyDBpass2025'",
+      "confidence": 0.9,
+      "remediation": "Replace with environment variable (e.g., os.getenv('DB_PASSWORD')).",
+      "variable": null
+    },
+    {
+      "file": "report.json",
+      "line": 85,
+      "secret_type": "AWS Access Key ID",
+      "secret_snippet": "AKIAIOSFODNN7EXAMPLE",
+      "confidence": 0.98,
+      "remediation": "Store in AWS credentials file or secret manager (e.g., AWS Secrets Manager).",
+      "variable": null
+    },
+    {
+      "file": "report.json",
+      "line": 94,
+      "secret_type": "Generic API Key",
+      "secret_snippet": "sk-12345abcde67890SECRET",
+      "confidence": 0.95,
+      "remediation": "Use environment variable (e.g., os.getenv('API_KEY')).",
+      "variable": null
+    },
+    {
+      "file": "report.json",
+      "line": 103,
+      "secret_type": "Password Assignment",
+      "secret_snippet": "PASSWORD = 'MyDBpass2025'",
+      "confidence": 0.9,
+      "remediation": "Replace with environment variable (e.g., os.getenv('DB_PASSWORD')).",
+      "variable": null
+    },
+    {
+      "file": "report.json",
+      "line": 112,
+      "secret_type": "AWS Access Key ID",
+      "secret_snippet": "AKIAIOSFODNN7EXAMPLE",
+      "confidence": 0.98,
+      "remediation": "Store in AWS credentials file or secret manager (e.g., AWS Secrets Manager).",
+      "variable": null
+    },
+    {
+      "file": "report.json",
+      "line": 121,
+      "secret_type": "Generic API Key",
+      "secret_snippet": "sk-THISISASECRETKEY123456",
+      "confidence": 0.95,
+      "remediation": "Use environment variable (e.g., os.getenv('API_KEY')).",
+      "variable": null
+    },
+    {
+      "file": "report.json",
+      "line": 130,
+      "secret_type": "Generic API Key",
+      "secret_snippet": "sk-ANOTHERSECRETKEY000",
+      "confidence": 0.95,
+      "remediation": "Use environment variable (e.g., os.getenv('API_KEY')).",
+      "variable": null
+    },
+    {
+      "file": "report.json",
+      "line": 139,
+      "secret_type": "Generic API Key",
+      "secret_snippet": "sk-ABCD123456SECRET",
+      "confidence": 0.95,
+      "remediation": "Use environment variable (e.g., os.getenv('API_KEY')).",
+      "variable": null
+    },
+    {
+      "file": "report.json",
+      "line": 148,
+      "secret_type": "Generic API Key",
+      "secret_snippet": "sk-THISISASECRETKEY123456",
+      "confidence": 0.95,
+      "remediation": "Use environment variable (e.g., os.getenv('API_KEY')).",
+      "variable": null
+    },
+    {
+      "file": "report.json",
+      "line": 157,
+      "secret_type": "Generic API Key",
+      "secret_snippet": "sk-ANOTHERSECRETKEY000",
+      "confidence": 0.95,
+      "remediation": "Use environment variable (e.g., os.getenv('API_KEY')).",
+      "variable": null
+    },
+    {
+      "file": "report.json",
+      "line": 166,
+      "secret_type": "Generic API Key",
+      "secret_snippet": "sk-ABCD123456SECRET",
+      "confidence": 0.95,
+      "remediation": "Use environment variable (e.g., os.getenv('API_KEY')).",
+      "variable": null
+    },
+    {
+      "file": "test_secret_scanner.py",
+      "line": 18,
+      "secret_type": "Generic API Key",
+      "secret_snippet": "sk-THISISASECRETKEY123456",
+      "confidence": 0.95,
+      "remediation": "Use environment variable (e.g., os.getenv('API_KEY')). Use environment variable API_KEY.",
+      "variable": "API_KEY"
+    },
+    {
+      "file": "test_secret_scanner.py",
+      "line": 19,
+      "secret_type": "Password Assignment",
+      "secret_snippet": "password: supersecret123\\n\")",
+      "confidence": 0.9,
+      "remediation": "Replace with environment variable (e.g., os.getenv('DB_PASSWORD')).",
+      "variable": null
+    },
+    {
+      "file": "test_secret_scanner.py",
+      "line": 20,
+      "secret_type": "Generic API Key",
+      "secret_snippet": "sk-ANOTHERSECRETKEY000",
+      "confidence": 0.95,
+      "remediation": "Use environment variable (e.g., os.getenv('API_KEY')).",
+      "variable": null
+    },
+    {
+      "file": "test_secret_scanner.py",
+      "line": 32,
+      "secret_type": "Generic API Key",
+      "secret_snippet": "sk-ABCD123456SECRET",
+      "confidence": 0.95,
+      "remediation": "Use environment variable (e.g., os.getenv('API_KEY')). Use environment variable API_KEY.",
+      "variable": "API_KEY"
+    },
+    {
+      "file": "test_secret_scanner.py",
+      "line": 42,
+      "secret_type": "High-Entropy String",
+      "secret_snippet": "A1b2C3d4E5f6G7h8I9j0K1L2M3N4O5P6",
+      "confidence": 0.75,
+      "remediation": "Validate if this is a secret; if so move to environment variable or secret manager.",
+      "variable": null
+    }
+  ]
+}
