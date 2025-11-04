@@ -1,0 +1,32 @@
+
+# Secrets and Environment Files
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Configuration files with secrets
+config/production.yaml
+config/secrets.yaml
+secrets.json
+
+# AWS credentials
+.aws/credentials
+.aws/config
+
+# SSH keys
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+
+# Database dumps
+*.sql
+*.dump
+
+# Logs that might contain secrets
+*.log
+logs/
