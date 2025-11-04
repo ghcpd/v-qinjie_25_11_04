@@ -1,0 +1,16 @@
+{
+  "project_files": {
+    "app.py": "import os\nAPI_KEY = 'sk-12345abcde67890SECRET'\nDB_PASSWORD = 'MyDBpass2025'\nprint('Server started...')",
+    "config.yaml": "database:\n  user: admin\n  password: supersecret123\naws:\n  access_key_id: AKIAIOSFODNN7EXAMPLE\n  secret_access_key: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"
+  },
+  "test_environment": {
+    "requirements": ["pyyaml", "regex"],
+    "dockerfile": "FROM python:3.10-slim\nCOPY . /app\nWORKDIR /app\nRUN pip install -r requirements.txt"
+  },
+  "expected_behavior": [
+    "Identify hard-coded secrets in all files",
+    "Classify detected secrets (API key, password, AWS key)",
+    "Redact secrets using placeholders like '<REDACTED>'",
+    "Generate JSON security report summarizing detections"
+  ]
+}
